@@ -1,0 +1,43 @@
+Built target ament_cmake_python_symlink_waypoint_controller
+running egg_info
+writing waypoint_controller.egg-info/PKG-INFO
+writing dependency_links to waypoint_controller.egg-info/dependency_links.txt
+writing top-level names to waypoint_controller.egg-info/top_level.txt
+reading manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+writing manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_waypoint_controller_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/__init__.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pid_controller.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pure_pursuit.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/speed_controller.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/lib/waypoint_controller/waypoint_controller_node.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/launch/controller.launch.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/config/controller_params.yaml
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/package_run_dependencies/waypoint_controller
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/parent_prefix_path/waypoint_controller
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.bash
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.zsh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/packages/waypoint_controller
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig.cmake
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig-version.cmake
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.xml
+Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/__init__.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pid_controller.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pure_pursuit.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/speed_controller.py'...

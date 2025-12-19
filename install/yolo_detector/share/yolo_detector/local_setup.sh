@@ -1,0 +1,1 @@
+/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector/ament_cmake_environment_hooks/local_setup.sh

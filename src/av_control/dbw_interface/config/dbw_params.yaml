@@ -1,0 +1,31 @@
+# DBW Interface Configuration
+
+dbw_bridge_node:
+  ros__parameters:
+    # CAN settings
+    can_interface: "can0"
+    can_bitrate: 500000
+    
+    # Testing mode
+    use_mock: true  # Use mock CAN for testing
+    
+    # Update settings
+    update_rate: 100.0  # Hz
+    
+    # Safety
+    watchdog_timeout: 0.1  # seconds
+    
+    # Frame
+    frame_id: "base_link"
+
+dbw_emulator_node:
+  ros__parameters:
+    # Vehicle parameters
+    wheelbase: 2.5  # meters
+    max_speed: 15.0  # m/s
+    
+    # Update rate
+    update_rate: 100.0  # Hz
+    
+    # TF publishing
+    publish_tf: true

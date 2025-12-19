@@ -1,0 +1,22 @@
+# Occupancy Grid Node Configuration
+
+occupancy_grid_node:
+  ros__parameters:
+    # Grid parameters
+    resolution: 0.1  # meters per cell
+    width: 20.0  # grid width in meters
+    height: 20.0  # grid height in meters
+    origin_x: 0.0  # origin x relative to robot
+    origin_y: -10.0  # origin y (centered)
+    
+    # Perception settings
+    max_range: 10.0  # maximum range to consider
+    use_depth: true
+    use_drivable: true
+    depth_subsample: 4  # subsample factor for speed
+    
+    # Publishing
+    publish_rate: 10.0  # Hz
+    
+    # TF frame
+    frame_id: "base_link"

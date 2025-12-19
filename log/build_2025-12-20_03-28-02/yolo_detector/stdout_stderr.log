@@ -1,0 +1,81 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_zenoh_cpp: 0.1.8 (/opt/ros/humble/share/rmw_zenoh_cpp/cmake)
+-- Using RMW implementation 'rmw_zenoh_cpp' as default
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+-- Found adas_interfaces: 0.0.0 (/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/share/adas_interfaces/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector
+Built target ament_cmake_python_symlink_yolo_detector
+running egg_info
+creating yolo_detector.egg-info
+writing yolo_detector.egg-info/PKG-INFO
+writing dependency_links to yolo_detector.egg-info/dependency_links.txt
+writing top-level names to yolo_detector.egg-info/top_level.txt
+writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+reading manifest file 'yolo_detector.egg-info/SOURCES.txt'
+writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_yolo_detector_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/__init__.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/detection_types.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/tracker.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/yolo_inference.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/lib/yolo_detector/yolo_detector_node.py
+CMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:204 (message):
+  ament_cmake_symlink_install_programs() can't find
+  '/home/pallab/Workspace/04_AV/vision-based-av/src/av_perception/yolo_detector/scripts/yolo_tracker_node.py'
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:326 (ament_cmake_symlink_install_programs)
+  cmake_install.cmake:46 (include)
+
+

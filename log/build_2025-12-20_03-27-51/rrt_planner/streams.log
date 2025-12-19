@@ -1,0 +1,40 @@
+[0.008s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/rrt_planner': /opt/cmake/3.31.5/bin/cmake /home/pallab/Workspace/04_AV/vision-based-av/src/av_planning/rrt_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pallab/Workspace/04_AV/vision-based-av/install/rrt_planner
+[0.012s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.012s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.012s]   CMake.
+[0.012s] 
+[0.012s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.012s]   to tell CMake that the project requires at least <min> but has been updated
+[0.012s]   to work with policies introduced by <max> or earlier.
+[0.012s] 
+[0.012s] 
+[0.161s] -- The C compiler identification is GNU 11.4.0
+[0.285s] -- The CXX compiler identification is GNU 11.4.0
+[0.296s] -- Detecting C compiler ABI info
+[0.344s] -- Detecting C compiler ABI info - done
+[0.358s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.358s] -- Detecting C compile features
+[0.358s] -- Detecting C compile features - done
+[0.367s] -- Detecting CXX compiler ABI info
+[0.412s] -- Detecting CXX compiler ABI info - done
+[0.432s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.433s] -- Detecting CXX compile features
+[0.434s] -- Detecting CXX compile features - done
+[0.458s] CMake Error at CMakeLists.txt:9 (find_package):
+[0.458s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.458s]   has asked CMake to find a package configuration file provided by
+[0.458s]   "ament_cmake", but CMake did not find one.
+[0.458s] 
+[0.458s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.458s]   any of the following names:
+[0.458s] 
+[0.458s]     ament_cmakeConfig.cmake
+[0.458s]     ament_cmake-config.cmake
+[0.458s] 
+[0.459s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.459s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.459s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.459s]   has been installed.
+[0.459s] 
+[0.459s] 
+[0.459s] -- Configuring incomplete, errors occurred!

@@ -1,0 +1,87 @@
+[0.006s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake /home/pallab/Workspace/04_AV/vision-based-av/src/av_perception/yolo_detector -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector
+[0.007s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.007s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.007s]   CMake.
+[0.007s] 
+[0.007s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.007s]   to tell CMake that the project requires at least <min> but has been updated
+[0.007s]   to work with policies introduced by <max> or earlier.
+[0.007s] 
+[0.008s] 
+[0.038s] -- The C compiler identification is GNU 11.4.0
+[0.076s] -- The CXX compiler identification is GNU 11.4.0
+[0.081s] -- Detecting C compiler ABI info
+[0.118s] -- Detecting C compiler ABI info - done
+[0.128s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.129s] -- Detecting C compile features
+[0.129s] -- Detecting C compile features - done
+[0.137s] -- Detecting CXX compiler ABI info
+[0.179s] -- Detecting CXX compiler ABI info - done
+[0.190s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.191s] -- Detecting CXX compile features
+[0.191s] -- Detecting CXX compile features - done
+[0.197s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.282s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.319s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.335s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.337s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.361s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.364s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.370s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.379s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.392s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.413s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.441s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.450s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.481s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.483s] -- Found rmw_zenoh_cpp: 0.1.8 (/opt/ros/humble/share/rmw_zenoh_cpp/cmake)
+[0.483s] -- Using RMW implementation 'rmw_zenoh_cpp' as default
+[0.489s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.533s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.534s] -- Found Threads: TRUE
+[0.593s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.611s] -- Found adas_interfaces: 0.0.0 (/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/share/adas_interfaces/cmake)
+[0.675s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.723s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.723s] -- Added test 'lint_cmake' to check CMake code style
+[0.724s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.725s] -- Added test 'xmllint' to check XML markup files
+[0.726s] -- Configuring done (0.7s)
+[0.730s] -- Generating done (0.0s)
+[0.730s] -- Build files have been written to: /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector
+[0.735s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake /home/pallab/Workspace/04_AV/vision-based-av/src/av_perception/yolo_detector -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector
+[0.737s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector -- -j20 -l20
+[0.754s] Built target ament_cmake_python_symlink_yolo_detector
+[0.920s] running egg_info
+[0.920s] creating yolo_detector.egg-info
+[0.920s] writing yolo_detector.egg-info/PKG-INFO
+[0.920s] writing dependency_links to yolo_detector.egg-info/dependency_links.txt
+[0.921s] writing top-level names to yolo_detector.egg-info/top_level.txt
+[0.921s] writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+[0.922s] reading manifest file 'yolo_detector.egg-info/SOURCES.txt'
+[0.922s] writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+[0.935s] Built target ament_cmake_python_build_yolo_detector_egg
+[0.938s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector -- -j20 -l20
+[0.939s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector
+[0.940s] -- Install configuration: ""
+[0.940s] -- Execute custom install script
+[0.940s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.sh
+[0.942s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.dsv
+[0.944s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/PKG-INFO
+[0.946s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.947s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.949s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/top_level.txt
+[0.951s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/__init__.py
+[0.953s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/detection_types.py
+[0.954s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/tracker.py
+[0.956s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/yolo_inference.py
+[0.958s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/lib/yolo_detector/yolo_detector_node.py
+[0.960s] CMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:204 (message):
+[0.960s]   ament_cmake_symlink_install_programs() can't find
+[0.960s]   '/home/pallab/Workspace/04_AV/vision-based-av/src/av_perception/yolo_detector/scripts/yolo_tracker_node.py'
+[0.960s] Call Stack (most recent call first):
+[0.960s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:326 (ament_cmake_symlink_install_programs)
+[0.960s]   cmake_install.cmake:46 (include)
+[0.960s] 
+[0.960s] 
+[0.960s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector' returned '1': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/yolo_detector

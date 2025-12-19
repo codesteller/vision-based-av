@@ -1,0 +1,31 @@
+# Vision Based AV Stack
+
+This repository contains a vision-based autonomous vehicle (AV) stack that integrates a single forward facing OAK-D Lite camera with a ROS2-based control system. The stack is designed to be modular and can be extended with additional sensors or components as needed. 
+
+## Sensors 
+- **OAK-D Lite Camera**: A stereo camera that provides depth perception and visual data for the AV stack.
+- **IMU**: An Inertial Measurement Unit that provides orientation and acceleration data to enhance the vehicle's navigation capabilities.
+- **GPS**: Global Positioning System for outdoor navigation and localization. (Optional, not included in this stack)
+- **Computer**: Jetson AGX Orin is used to run the ROS2 stack and process data from the sensors. The repo is optimize to use TensorRT for inference on the Jetson AGX Orin.
+- **DBW**: Drive-by-Wire system for controlling the vehicle's steering, throttle, and brake. The ADAS Interface Messages are used to communicate with the DBW system.
+
+## Overview
+The AV stack uses the OAK-D Lite camera to capture visual data, i.e. RGB images and depth maps, and processes this data to make navigation decisions. The IMU provides additional information about the vehicle's movement, which is crucial for accurate control and navigation. The stack is designed over ROS2 humble and uses various ROS2 packages for perception, planning, and control.
+[ ] The camera captures images and depth data.
+[ ] An object detection model Yolov11s is used to identify and track objects in the environment.
+[ ] The Depth data is used to calculate distances to detected objects.
+[ ] A segmenation model is used to identify drivable areas.
+[ ] Create a Occupancy Grid Map from the segmentation model, detection & tracking data, and depth information.
+[ ] A simple planning algorithm like RRT* is used to plan a path through the environment to give waypoints to the vehicle.
+[ ] The path is then converted into a series of waypoints that the vehicle can follow.
+[ ] The vehicle's control system receives these waypoints and uses them to navigate through the environment.
+[ ] The stack can be extended with additional sensors or components as needed, such as GPS for outdoor navigation.
+[ ] The generated path is then used to control the vehicle's movement by generating Steering, Throttle, and Brake commands.
+
+## Dependencies
+- ROS2 Humble
+- OAK-D Lite Camera Drivers
+- Yolov11s Object Detection Model - Ultralytics
+- Segmentation Model (e.g., DeepLabV3)
+- RRT* Path Planning Algorithm
+- ADAS Interface Messages - For DBW Actuator Commands

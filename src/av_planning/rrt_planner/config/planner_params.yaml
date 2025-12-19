@@ -1,0 +1,32 @@
+# RRT* Planner Node Configuration
+
+rrt_planner_node:
+  ros__parameters:
+    # RRT* algorithm parameters
+    max_iterations: 1000
+    step_size: 0.5  # meters
+    goal_sample_rate: 0.1  # probability of sampling goal
+    search_radius: 2.0  # rewiring radius
+    goal_threshold: 0.5  # distance to consider goal reached
+    max_planning_time: 0.5  # seconds
+    
+    # Kinematic constraints (Ackermann)
+    min_turn_radius: 2.0  # meters
+    enable_kinematic_constraints: true
+    
+    # Optimizations
+    use_informed_sampling: true  # Informed RRT*
+    
+    # Path post-processing
+    smoothing_method: "both"  # none, shortcut, bspline, both
+    path_spacing: 0.5  # meters between waypoints
+    
+    # Replanning
+    replan_rate: 5.0  # Hz
+    lookahead_distance: 5.0  # default goal distance
+    
+    # Visualization
+    publish_tree: false  # publish RRT tree for debugging
+    
+    # TF frame
+    frame_id: "base_link"

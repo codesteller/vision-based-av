@@ -1,0 +1,39 @@
+# YOLO Detector Configuration
+# Parameters for yolo_detector_node
+
+yolo_detector_node:
+  ros__parameters:
+    # Model settings
+    model_path: "yolov11s.pt"
+    confidence_threshold: 0.5
+    nms_threshold: 0.45
+    input_size: 640
+    
+    # Inference settings (Jetson AGX Orin optimization)
+    use_tensorrt: true
+    half_precision: true  # FP16
+    
+    # Tracking
+    enable_tracking: true
+    
+    # Depth integration
+    use_depth: true
+    
+    # Filter to AV-relevant classes only
+    # (person, bicycle, car, motorcycle, bus, truck, traffic light, stop sign)
+    av_classes_only: true
+    
+    # Visualization
+    publish_markers: true
+    
+    # TF frame
+    frame_id: "camera_rgb_optical_frame"
+
+# Tracker settings
+tracker:
+  ros__parameters:
+    max_age: 30
+    min_hits: 3
+    iou_threshold: 0.3
+    high_thresh: 0.5
+    low_thresh: 0.1

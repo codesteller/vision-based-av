@@ -1,0 +1,63 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found tf2_ros: 0.25.17 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_zenoh_cpp: 0.1.8 (/opt/ros/humble/share/rmw_zenoh_cpp/cmake)
+-- Using RMW implementation 'rmw_zenoh_cpp' as default
+-- Found adas_interfaces: 0.0.0 (/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/share/adas_interfaces/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller
+Built target ament_cmake_python_symlink_waypoint_controller
+running egg_info
+writing waypoint_controller.egg-info/PKG-INFO
+writing dependency_links to waypoint_controller.egg-info/dependency_links.txt
+writing top-level names to waypoint_controller.egg-info/top_level.txt
+reading manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+writing manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_waypoint_controller_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.sh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/top_level.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/__init__.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pid_controller.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pure_pursuit.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/speed_controller.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/lib/waypoint_controller/waypoint_controller_node.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/launch/controller.launch.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/config/controller_params.yaml
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/package_run_dependencies/waypoint_controller
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/parent_prefix_path/waypoint_controller
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.sh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.dsv
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.bash
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.sh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.zsh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.dsv
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/packages/waypoint_controller
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig.cmake
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig-version.cmake
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.xml
+Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller'...

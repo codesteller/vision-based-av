@@ -1,0 +1,47 @@
+[0.014s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller -- -j20 -l20
+[0.032s] Built target ament_cmake_python_symlink_waypoint_controller
+[0.221s] running egg_info
+[0.221s] writing waypoint_controller.egg-info/PKG-INFO
+[0.221s] writing dependency_links to waypoint_controller.egg-info/dependency_links.txt
+[0.222s] writing top-level names to waypoint_controller.egg-info/top_level.txt
+[0.224s] reading manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+[0.226s] writing manifest file 'waypoint_controller.egg-info/SOURCES.txt'
+[0.241s] Built target ament_cmake_python_build_waypoint_controller_egg
+[0.244s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller -- -j20 -l20
+[0.246s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller
+[0.248s] -- Install configuration: ""
+[0.248s] -- Execute custom install script
+[0.248s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.sh
+[0.251s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/pythonpath.dsv
+[0.253s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/PKG-INFO
+[0.255s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.257s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.259s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller-0.1.0-py3.10.egg-info/top_level.txt
+[0.261s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/__init__.py
+[0.262s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pid_controller.py
+[0.264s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pure_pursuit.py
+[0.265s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/speed_controller.py
+[0.267s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/lib/waypoint_controller/waypoint_controller_node.py
+[0.269s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/launch/controller.launch.py
+[0.271s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/config/controller_params.yaml
+[0.273s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/package_run_dependencies/waypoint_controller
+[0.274s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/parent_prefix_path/waypoint_controller
+[0.276s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.sh
+[0.277s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/ament_prefix_path.dsv
+[0.279s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.sh
+[0.280s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/environment/path.dsv
+[0.282s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.bash
+[0.284s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.sh
+[0.285s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.zsh
+[0.287s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/local_setup.dsv
+[0.289s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.dsv
+[0.291s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/ament_index/resource_index/packages/waypoint_controller
+[0.292s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig.cmake
+[0.294s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/cmake/waypoint_controllerConfig-version.cmake
+[0.296s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/share/waypoint_controller/package.xml
+[0.333s] Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller'...
+[0.333s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/__init__.py'...
+[0.333s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pid_controller.py'...
+[0.333s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/pure_pursuit.py'...
+[0.333s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/waypoint_controller/local/lib/python3.10/dist-packages/waypoint_controller/speed_controller.py'...
+[0.339s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller

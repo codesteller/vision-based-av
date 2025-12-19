@@ -1,0 +1,42 @@
+[0.017s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid -- -j20 -l20
+[0.032s] Built target ament_cmake_python_symlink_occupancy_grid
+[0.260s] running egg_info
+[0.261s] writing occupancy_grid.egg-info/PKG-INFO
+[0.261s] writing dependency_links to occupancy_grid.egg-info/dependency_links.txt
+[0.261s] writing top-level names to occupancy_grid.egg-info/top_level.txt
+[0.264s] reading manifest file 'occupancy_grid.egg-info/SOURCES.txt'
+[0.264s] writing manifest file 'occupancy_grid.egg-info/SOURCES.txt'
+[0.288s] Built target ament_cmake_python_build_occupancy_grid_egg
+[0.291s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid -- -j20 -l20
+[0.292s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid
+[0.294s] -- Install configuration: ""
+[0.294s] -- Execute custom install script
+[0.295s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/pythonpath.sh
+[0.296s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/pythonpath.dsv
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid-0.1.0-py3.10.egg-info/PKG-INFO
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid-0.1.0-py3.10.egg-info/top_level.txt
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid/__init__.py
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid/grid_fusion.py
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid/grid_generator.py
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/lib/occupancy_grid/occupancy_grid_node.py
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/launch/grid.launch.py
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/config/grid_params.yaml
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/ament_index/resource_index/package_run_dependencies/occupancy_grid
+[0.297s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/ament_index/resource_index/parent_prefix_path/occupancy_grid
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/ament_prefix_path.sh
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/ament_prefix_path.dsv
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/path.sh
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/environment/path.dsv
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/local_setup.bash
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/local_setup.sh
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/local_setup.zsh
+[0.298s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/local_setup.dsv
+[0.298s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/package.dsv
+[0.299s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/ament_index/resource_index/packages/occupancy_grid
+[0.299s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/cmake/occupancy_gridConfig.cmake
+[0.299s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/cmake/occupancy_gridConfig-version.cmake
+[0.300s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/share/occupancy_grid/package.xml
+[0.337s] Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/occupancy_grid/local/lib/python3.10/dist-packages/occupancy_grid'...
+[0.361s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/occupancy_grid

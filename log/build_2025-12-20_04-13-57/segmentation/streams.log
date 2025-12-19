@@ -1,0 +1,66 @@
+[0.016s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation -- -j20 -l20
+[0.037s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.217s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.228s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.228s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.258s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.260s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.265s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.273s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.283s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.304s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.338s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.345s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.369s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.370s] -- Found rmw_zenoh_cpp: 0.1.8 (/opt/ros/humble/share/rmw_zenoh_cpp/cmake)
+[0.371s] -- Using RMW implementation 'rmw_zenoh_cpp' as default
+[0.518s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.612s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.612s] -- Added test 'lint_cmake' to check CMake code style
+[0.612s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.613s] -- Added test 'xmllint' to check XML markup files
+[0.614s] -- Configuring done (0.6s)
+[0.623s] -- Generating done (0.0s)
+[0.625s] -- Build files have been written to: /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation
+[0.644s] Built target ament_cmake_python_symlink_segmentation
+[0.839s] running egg_info
+[0.839s] writing segmentation.egg-info/PKG-INFO
+[0.839s] writing dependency_links to segmentation.egg-info/dependency_links.txt
+[0.840s] writing top-level names to segmentation.egg-info/top_level.txt
+[0.841s] reading manifest file 'segmentation.egg-info/SOURCES.txt'
+[0.842s] writing manifest file 'segmentation.egg-info/SOURCES.txt'
+[0.858s] Built target ament_cmake_python_build_segmentation_egg
+[0.861s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation -- -j20 -l20
+[0.863s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation
+[0.864s] -- Install configuration: ""
+[0.864s] -- Execute custom install script
+[0.864s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/pythonpath.sh
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/pythonpath.dsv
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation-0.1.0-py3.10.egg-info/PKG-INFO
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation-0.1.0-py3.10.egg-info/top_level.txt
+[0.865s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation/__init__.py
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation/drivable_area.py
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation/segmentation_model.py
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/lib/segmentation/segmentation_node.py
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/launch/segmentation.launch.py
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/config/segmentation_params.yaml
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/models/README.md
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/ament_index/resource_index/package_run_dependencies/segmentation
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/ament_index/resource_index/parent_prefix_path/segmentation
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/ament_prefix_path.sh
+[0.866s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/ament_prefix_path.dsv
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/path.sh
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/environment/path.dsv
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/local_setup.bash
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/local_setup.sh
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/local_setup.zsh
+[0.867s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/local_setup.dsv
+[0.867s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/package.dsv
+[0.869s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/ament_index/resource_index/packages/segmentation
+[0.869s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/cmake/segmentationConfig.cmake
+[0.869s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/cmake/segmentationConfig-version.cmake
+[0.870s] -- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/share/segmentation/package.xml
+[0.896s] Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/segmentation/local/lib/python3.10/dist-packages/segmentation'...
+[0.900s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation

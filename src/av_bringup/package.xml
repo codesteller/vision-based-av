@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>av_bringup</name>
+  <version>0.1.0</version>
+  <description>Vision-based AV stack bringup and launch files</description>
+  <maintainer email="codesteller@example.com">codesteller</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Perception packages -->
+  <exec_depend>oak_camera_driver</exec_depend>
+  <exec_depend>yolo_detector</exec_depend>
+  <exec_depend>segmentation</exec_depend>
+  
+  <!-- Mapping packages -->
+  <exec_depend>occupancy_grid</exec_depend>
+  
+  <!-- Planning packages -->
+  <exec_depend>rrt_planner</exec_depend>
+  
+  <!-- Control packages -->
+  <exec_depend>waypoint_controller</exec_depend>
+  <exec_depend>dbw_interface</exec_depend>
+  
+  <!-- Interfaces -->
+  <exec_depend>adas_interfaces</exec_depend>
+  
+  <!-- ROS2 dependencies -->
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

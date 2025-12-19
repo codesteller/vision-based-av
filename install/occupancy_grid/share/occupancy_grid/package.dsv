@@ -1,0 +1,8 @@
+source;share/occupancy_grid/hook/cmake_prefix_path.ps1
+source;share/occupancy_grid/hook/cmake_prefix_path.dsv
+source;share/occupancy_grid/hook/cmake_prefix_path.sh
+source;share/occupancy_grid/local_setup.bash
+source;share/occupancy_grid/local_setup.dsv
+source;share/occupancy_grid/local_setup.ps1
+source;share/occupancy_grid/local_setup.sh
+source;share/occupancy_grid/local_setup.zsh

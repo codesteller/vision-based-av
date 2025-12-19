@@ -1,0 +1,4 @@
+Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation -- -j20 -l20
+Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation -- -j20 -l20
+Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation
+Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/segmentation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/segmentation

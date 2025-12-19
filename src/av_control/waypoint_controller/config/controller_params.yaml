@@ -1,0 +1,28 @@
+# Waypoint Controller Node Configuration
+
+waypoint_controller_node:
+  ros__parameters:
+    # Pure Pursuit parameters
+    lookahead_distance: 2.0  # base lookahead (meters)
+    min_lookahead: 1.0
+    max_lookahead: 5.0
+    lookahead_gain: 0.3  # speed-dependent gain
+    wheelbase: 2.5  # vehicle wheelbase (meters)
+    max_steering_angle: 0.5  # radians (~28 degrees)
+    
+    # Speed control parameters
+    speed_kp: 0.5
+    speed_ki: 0.1
+    speed_kd: 0.05
+    max_speed: 10.0  # m/s
+    target_speed: 5.0  # m/s
+    max_throttle: 0.8
+    max_brake: 0.8
+    
+    # Control settings
+    control_rate: 50.0  # Hz
+    enable_dbw: true
+    publish_cmd_vel: true  # also publish Twist for simulation
+    
+    # Frame
+    frame_id: "base_link"

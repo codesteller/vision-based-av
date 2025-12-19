@@ -1,0 +1,1 @@
+/home/pallab/Workspace/04_AV/vision-based-av/build/waypoint_controller/ament_cmake_core/waypoint_controllerConfig-version.cmake

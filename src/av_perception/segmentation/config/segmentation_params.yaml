@@ -1,0 +1,27 @@
+# Segmentation Node Configuration
+# Parameters for semantic segmentation
+
+segmentation_node:
+  ros__parameters:
+    # Model settings
+    model_type: "deeplabv3"  # Options: deeplabv3, bisenetv2, pidnet, yoloseg
+    model_path: ""  # Leave empty for default pretrained
+    input_size: 512
+    
+    # Inference settings (Jetson AGX Orin optimization)
+    use_tensorrt: true
+    half_precision: true  # FP16
+    
+    # Drivable area class IDs (Cityscapes)
+    # 0 = road, 1 = sidewalk
+    drivable_class_ids: [0, 1]
+    
+    # Visualization
+    publish_colored: true
+    publish_drivable_overlay: true
+    
+    # Lane following
+    compute_steering: true
+    
+    # TF frame
+    frame_id: "camera_rgb_optical_frame"

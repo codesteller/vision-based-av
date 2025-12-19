@@ -1,0 +1,91 @@
+[0.007s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake /home/pallab/Workspace/04_AV/vision-based-av/src/av_control/dbw_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface
+[0.008s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.008s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.008s]   CMake.
+[0.008s] 
+[0.008s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.008s]   to tell CMake that the project requires at least <min> but has been updated
+[0.008s]   to work with policies introduced by <max> or earlier.
+[0.008s] 
+[0.008s] 
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.079s] -- The CXX compiler identification is GNU 11.4.0
+[0.084s] -- Detecting C compiler ABI info
+[0.123s] -- Detecting C compiler ABI info - done
+[0.136s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.136s] -- Detecting C compile features
+[0.137s] -- Detecting C compile features - done
+[0.143s] -- Detecting CXX compiler ABI info
+[0.185s] -- Detecting CXX compiler ABI info - done
+[0.196s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.196s] -- Detecting CXX compile features
+[0.197s] -- Detecting CXX compile features - done
+[0.202s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.289s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.327s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.343s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.344s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.367s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.371s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.376s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.385s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.398s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.420s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.431s] -- Found adas_interfaces: 0.0.0 (/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/share/adas_interfaces/cmake)
+[0.499s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.548s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.549s] -- Added test 'lint_cmake' to check CMake code style
+[0.549s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.550s] -- Added test 'xmllint' to check XML markup files
+[0.551s] -- Configuring done (0.5s)
+[0.555s] -- Generating done (0.0s)
+[0.555s] -- Build files have been written to: /home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface
+[0.561s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake /home/pallab/Workspace/04_AV/vision-based-av/src/av_control/dbw_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface
+[0.561s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface -- -j20 -l20
+[0.580s] Built target ament_cmake_python_symlink_dbw_interface
+[0.737s] running egg_info
+[0.737s] creating dbw_interface.egg-info
+[0.737s] writing dbw_interface.egg-info/PKG-INFO
+[0.737s] writing dependency_links to dbw_interface.egg-info/dependency_links.txt
+[0.738s] writing top-level names to dbw_interface.egg-info/top_level.txt
+[0.738s] writing manifest file 'dbw_interface.egg-info/SOURCES.txt'
+[0.740s] reading manifest file 'dbw_interface.egg-info/SOURCES.txt'
+[0.740s] writing manifest file 'dbw_interface.egg-info/SOURCES.txt'
+[0.752s] Built target ament_cmake_python_build_dbw_interface_egg
+[0.754s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --build /home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface -- -j20 -l20
+[0.755s] Invoking command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface
+[0.757s] -- Install configuration: ""
+[0.757s] -- Execute custom install script
+[0.757s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/pythonpath.sh
+[0.759s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/pythonpath.dsv
+[0.760s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface-0.1.0-py3.10.egg-info/PKG-INFO
+[0.762s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.763s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.765s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface-0.1.0-py3.10.egg-info/top_level.txt
+[0.766s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/__init__.py
+[0.768s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/can_protocol.py
+[0.769s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/dbw_bridge.py
+[0.771s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/lib/dbw_interface/dbw_bridge_node.py
+[0.772s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/lib/dbw_interface/dbw_emulator_node.py
+[0.774s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/launch/dbw.launch.py
+[0.776s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/config/dbw_params.yaml
+[0.777s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/ament_index/resource_index/package_run_dependencies/dbw_interface
+[0.779s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/ament_index/resource_index/parent_prefix_path/dbw_interface
+[0.781s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/ament_prefix_path.sh
+[0.783s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/ament_prefix_path.dsv
+[0.785s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/path.sh
+[0.786s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/environment/path.dsv
+[0.788s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/local_setup.bash
+[0.789s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/local_setup.sh
+[0.791s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/local_setup.zsh
+[0.793s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/local_setup.dsv
+[0.795s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/package.dsv
+[0.796s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/ament_index/resource_index/packages/dbw_interface
+[0.798s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/cmake/dbw_interfaceConfig.cmake
+[0.799s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/cmake/dbw_interfaceConfig-version.cmake
+[0.801s] -- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/share/dbw_interface/package.xml
+[0.824s] Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface'...
+[0.824s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/__init__.py'...
+[0.824s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/can_protocol.py'...
+[0.824s] Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/dbw_interface/local/lib/python3.10/dist-packages/dbw_interface/dbw_bridge.py'...
+[0.828s] Invoked command in '/home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface' returned '0': AMENT_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/lib:/opt/ros/humble/opt/zenoh_cpp_vendor/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/pallab/Apsoft/mobile_dev/android_sdk//cmdline-tools/latest/lib:/opt/opencv/4.11.0/install/lib:/usr/local/cuda/lib64 PYTHONPATH=/home/pallab/Workspace/04_AV/vision-based-av/install/adas_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/cmake/3.31.5/bin/cmake --install /home/pallab/Workspace/04_AV/vision-based-av/build/dbw_interface

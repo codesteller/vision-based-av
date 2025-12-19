@@ -1,0 +1,45 @@
+Built target ament_cmake_python_symlink_yolo_detector
+running egg_info
+writing yolo_detector.egg-info/PKG-INFO
+writing dependency_links to yolo_detector.egg-info/dependency_links.txt
+writing top-level names to yolo_detector.egg-info/top_level.txt
+reading manifest file 'yolo_detector.egg-info/SOURCES.txt'
+writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_yolo_detector_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.sh
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector-0.1.0-py3.10.egg-info/top_level.txt
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/__init__.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/detection_types.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/tracker.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/yolo_inference.py
+-- Up-to-date symlink: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/lib/yolo_detector/yolo_detector_node.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/lib/yolo_detector/yolo_tracker_node.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/launch/detector.launch.py
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/config/detector_params.yaml
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/models/README.md
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/ament_index/resource_index/package_run_dependencies/yolo_detector
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/ament_index/resource_index/parent_prefix_path/yolo_detector
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/ament_prefix_path.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/ament_prefix_path.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/path.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/environment/path.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/local_setup.bash
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/local_setup.sh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/local_setup.zsh
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/local_setup.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/package.dsv
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/ament_index/resource_index/packages/yolo_detector
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/cmake/yolo_detectorConfig.cmake
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/cmake/yolo_detectorConfig-version.cmake
+-- Symlinking: /home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/share/yolo_detector/package.xml
+Listing '/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/__init__.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/detection_types.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/tracker.py'...
+Compiling '/home/pallab/Workspace/04_AV/vision-based-av/install/yolo_detector/local/lib/python3.10/dist-packages/yolo_detector/yolo_inference.py'...

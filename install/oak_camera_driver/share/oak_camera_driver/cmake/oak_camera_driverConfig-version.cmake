@@ -1,0 +1,1 @@
+/home/pallab/Workspace/04_AV/vision-based-av/build/oak_camera_driver/ament_cmake_core/oak_camera_driverConfig-version.cmake

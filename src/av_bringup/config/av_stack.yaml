@@ -1,0 +1,35 @@
+# AV Stack Global Configuration
+
+# This file contains shared configuration parameters
+# Individual node configs are in their respective packages
+
+av_stack:
+  # Frame IDs
+  frames:
+    base_link: "base_link"
+    odom: "odom"
+    map: "map"
+    camera_rgb: "camera_rgb_optical_frame"
+    camera_depth: "camera_depth_optical_frame"
+  
+  # Vehicle parameters
+  vehicle:
+    wheelbase: 2.5  # meters
+    track_width: 1.6  # meters
+    max_steering_angle: 0.5  # radians
+    max_speed: 15.0  # m/s
+    
+  # Perception parameters
+  perception:
+    max_detection_range: 50.0  # meters
+    min_detection_range: 0.5  # meters
+    
+  # Planning parameters
+  planning:
+    lookahead_distance: 5.0  # meters
+    replan_rate: 5.0  # Hz
+    
+  # Control parameters
+  control:
+    target_speed: 5.0  # m/s
+    control_rate: 50.0  # Hz

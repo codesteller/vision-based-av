@@ -1,0 +1,1 @@
+/home/pallab/Workspace/04_AV/vision-based-av/build/adas_interfaces/rosidl_generator_c/adas_interfaces/msg/detail/battery_feedback__struct.h

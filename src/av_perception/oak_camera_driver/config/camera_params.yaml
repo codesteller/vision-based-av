@@ -1,0 +1,43 @@
+# OAK-D Lite Camera Configuration
+# Parameters for oak_camera_node
+
+oak_camera_node:
+  ros__parameters:
+    # Frame rate
+    fps: 30
+    
+    # Enable/disable streams
+    enable_rgb: true
+    enable_depth: true
+    enable_imu: true
+    
+    # Depth alignment to RGB
+    depth_align: true
+    
+    # Publish colorized depth for visualization
+    publish_depth_color: true
+    
+    # TF frame IDs
+    rgb_frame_id: "camera_rgb_optical_frame"
+    depth_frame_id: "camera_depth_optical_frame"
+    imu_frame_id: "camera_imu_frame"
+
+# Synchronized RGB-D node configuration
+oak_rgbd_node:
+  ros__parameters:
+    # Frame rate
+    fps: 30
+    
+    # Resolution settings
+    rgb_resolution: "720p"
+    depth_resolution: "400p"
+    
+    # TF frame IDs
+    rgb_frame_id: "camera_rgb_optical_frame"
+    depth_frame_id: "camera_depth_optical_frame"
+    
+    # Stereo depth settings
+    extended_disparity: false
+    subpixel: true
+    lr_check: true
+    confidence_threshold: 200
